@@ -1,12 +1,12 @@
 # Data Platform Control Tower
 
-A portfolio-ready operations console for monitoring pipeline health, incidents, lineage, SLAs, and cloud spend across a modern data platform.
+When a pipeline is late, I want to know which reports depend on it before I decide what to rerun. I built this console to bring incident history, freshness, downstream dependencies and cost into the same view.
 
 The included demo is fully local and deterministic: it does not require AWS, Snowflake, Airflow, or an API key. It models the operational signals those systems provide and exposes adapter-ready API boundaries for future live integrations.
 
 ![Data Platform Control Tower dashboard](docs/dashboard.png)
 
-## What reviewers can see
+## What the demo covers
 
 - Eight batch and streaming pipelines with status, freshness, SLA, success rate, and volume
 - Incident triage with root-cause context, blast-radius analysis, and approval-gated remediation
@@ -41,7 +41,7 @@ uvicorn app.main:app --reload
 Run verification:
 
 ```bash
-pytest
+python -m pytest
 ```
 
 ## Architecture
